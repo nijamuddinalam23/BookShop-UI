@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books Shop </title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo"> Books shop</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#ebook">E-book</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cart">My Cart</a></li>
+      </ul>
+      <div class="nav-right">
+        <i class="fas fa-search"></i>
+        <span>EN <i class="fas fa-chevron-down"></i></span>
+        <img src="imges\image copy.png" alt="image not found " class="User_avtar">
+
+      </div>
+      <div class="mobile-menu">
+        <i class="fas fa-bars" onclick="toggleMenu()"></i>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-nav active " id="mobileNav">
+    <div class="close-menu">
+      <i class="fas fa-times " onclick="toggleMenu()"></i>
+    </div>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#ebook">E-book</a>
+    <a href="#about">About</a>
+    <a href="#cart">My Cart</a>
+
+  </div>
+
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+      <h1> Find Your </br> Next Books</h1>
+      <p> Discover a world where every page bring a new Advanture.</p>
+      <button class="btn">Explore Now <i class="fas fa-arrow-right"></i></button>
+    </div>
+    <div class="book-slider-container">
+      <div class="book-slider">
+        <div class="book-card"> <img src="imges\toa-heftiba-ip9R11FMbV8-unsplash.jpg" alt="book1"></div>
+        <div class="book-card"> <img src="imges\tom-hermans-9BoqXzEeQqM-unsplash.jpg" alt="book2"></div>
+        <div class="book-card"> <img src="imges\alexandra-fuller-4RNLzJzEMMs-unsplash.jpg" alt="book3"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Authors Section -->
+  <section class="authors">
+    <div class="author-cards">
+      <img src="imges\author1.jpg" alt="author_img">
+      <span>Author One</span>
+    </div>
+    <div class="author-cards">
+      <img src="imges\author.jpg" alt="author_img">
+      <span>Author Two</span>
+    </div>
+    <div class="author-cards">
+      <img src="imges\author2.jpg" alt="author_img">
+      <span>Author Three</span>
+    </div>
+  </section>
+
+  <!-- reocommend books -->
+  <section class="reocommended" id="shop">
+
+    <div class="section-header">
+      <h2>Reocommend Books</h2>
+      <a href="#" class="see-all">See All<i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="books-grid">
+      <div class="book-item">
+        <img src="imges\library.jpg" alt="library img" />
+        <h3> Book Title 1</h3>
+        <p>Author Name</p>
+        <div class="rting">⭐⭐⭐⭐⭐</div>
+        <div class="price">20$</div>
+        <button class="add-to-cart">Add To Cart</buttonclass>
+      </div>
+
+      <div class="book-item">
+        <img src="imges\library.jpg" alt="library img" />
+        <h3> Book Title 1</h3>
+        <p>Author Name</p>
+        <div class="rting">⭐⭐⭐⭐⭐</div>
+        <div class="price">20$</div>
+        <button class="add-to-cart">Add To Cart</buttonclass>
+      </div>
+
+      <div class="book-item">
+        <img src="imges\library.jpg" alt="library img" />
+        <h3> Book Title 1</h3>
+        <p>Author Name</p>
+        <div class="rting">⭐⭐⭐⭐⭐</div>
+        <div class="price">20$</div>
+        <button class="add-to-cart">Add To Cart</buttonclass>
+      </div>
+
+      <div class="book-item">
+        <img src="imges\library1.jpg" alt="library img" />
+        <h3> Book Title 1</h3>
+        <p>Author Name</p>
+        <div class="rting">⭐⭐⭐⭐⭐</div>
+        <div class="price">20$</div>
+        <button class="add-to-cart">Add To Cart</buttonclass>
+      </div>
+    </div>
+  </section>
+  <h2 style=" text-align: center;" class="section-title">What Our Readers Say</h2>
+  <section class="reviews" id="reviews">
+    <div class="section-header">
+      <section class="reviews">
+      </section>
+
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <img src="imges\library-of-congress-v6raVW7T8GU-unsplash.jpg" alt="">
+          <div class="revier-info">
+            <h3>John Doe</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="review-text">
+          Amazing collection of books! I found so many titles that I love.
+        </div>
+      </div>
+
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <img src="imges\library-of-congress-v6raVW7T8GU-unsplash.jpg" alt="">
+          <div class="revier-info">
+            <h3>John Doe</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="review-text">
+          Amazing collection of books! I found so many titles that I love.
+        </div>
+      </div>
+
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <img src="imges\library-of-congress-v6raVW7T8GU-unsplash.jpg" alt="">
+          <div class="revier-info">
+            <h3>John Doe</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="review-text">
+          Amazing collection of books! I found so many titles that I love.
+        </div>
+      </div>
+
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <img src="imges\library-of-congress-v6raVW7T8GU-unsplash.jpg" alt="">
+          <div class="revier-info">
+            <h3>John Doe</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="review-text">
+          Amazing collection of books! I found so many titles that I love.
+        </div>
+      </div>
+
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <img src="imges\library-of-congress-v6raVW7T8GU-unsplash.jpg" alt="">
+          <div class="revier-info">
+            <h3>John Doe</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="review-text">
+          Amazing collection of books! I found so many titles that I love.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+
+        <h3>Book Store</h3>
+        <p>Your one-stop shop for all your reading needs. Discover, explore, and indulge in the world of books with us.
+        </p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Quick links </h3>
+        <a href="#about-us">About Us </a>
+        <a href="#shop">Shop </a>
+        <a href="#ebooks">E-books </a>
+        <a href="#blog">Blog </a>
+        <a href="#contact">Contact </a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Customer Service </h3>
+        <a href="#help">Help </a>
+        <a href="#shop-info">Shop info </a>
+        <a href="#return">Returns </a>
+        <a href="#faq">FAQ </a>
+        <a href="#policy">Privecy Policy </a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3> Contact Us </h3>
+      <p><i class="fas fa-map-marker-alt"></i> Ashoka Garden Bhopal,462022</p>
+      <p><i class="fas fa-phone"></i> +91 8521312429</p>
+      <p><i class="fas fa-envelope"></i> nijamuddinalam23@gmail.com</p>
+      <p><i class="fas fa-clock"></i> Mon -Fri</p>
+    </div>
+    <div class="footer-button">
+      <p>
+        &copy 2026 Booke shop. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
